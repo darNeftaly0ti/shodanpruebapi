@@ -1,0 +1,23 @@
+{
+  "name": "shodan-guatemala-scanner",
+  "version": "1.0.0",
+  "description": "Script de consola para consultar la API de Shodan con filtros específicos para Guatemala",
+  "main": "shodan.ts",
+  "scripts": {
+    "start": "ts-node shodan.ts",
+    "build": "tsc shodan.ts",
+    "dev": "ts-node --watch shodan.ts"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "keywords": ["shodan", "api", "guatemala", "security", "scanner"],
+  "author": "Estudiante UMG",
+  "license": "MIT"
+}
